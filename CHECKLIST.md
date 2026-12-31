@@ -4,7 +4,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 **Legend:** `[x]` done · `[ ] 🟡` attempted / needs attention · `[ ]` not started. Bonus exercises are listed but not counted in the totals.
 
-**Overall:** 41 / 522 core exercises done, 6 need attention.
+**Overall:** 41 / 522 core exercises done, 2 need attention.
 
 ## Summary
 
@@ -12,7 +12,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 |---|---|---|---|---|---|
 | 0.0 | [Prerequisites](chapter0_fundamentals/exercises/part0_prereqs/0.0_Prerequisites_exercises.ipynb) | 🟡 In progress | 24 | 1 | 32 |
 | 0.1 | [Ray Tracing](chapter0_fundamentals/exercises/part1_ray_tracing/0.1_Ray_Tracing_exercises.ipynb) | ⬜ Not started | 0 | 0 | 9 |
-| 0.2 | [CNNs & ResNets](chapter0_fundamentals/exercises/part2_cnns/0.2_CNNs_%26_ResNets_exercises.ipynb) | 🟡 In progress | 10 | 1 | 11 |
+| 0.2 | [CNNs & ResNets](chapter0_fundamentals/exercises/part2_cnns/0.2_CNNs_%26_ResNets_exercises.ipynb) | 🟡 In progress | 10 | 0 | 11 |
 | 0.3 | [Optimization](chapter0_fundamentals/exercises/part3_optimization/0.3_Optimization_exercises.ipynb) | 🟡 In progress | 4 | 0 | 9 |
 | 0.4 | [Backprop](chapter0_fundamentals/exercises/part4_backprop/0.4_Backprop_exercises.ipynb) | ⬜ Not started | 0 | 0 | 21 |
 | 0.5.1 | [VAEs](chapter0_fundamentals/exercises/part51_vaes/0.5.1_VAEs_exercises.ipynb) | ⬜ Not started | 0 | 0 | 4 |
@@ -32,14 +32,14 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 | 2.1 | [Intro to RL](chapter2_rl/exercises/part1_intro_to_rl/2.1_Intro_to_RL_exercises.ipynb) | 🟡 In progress | 2 | 0 | 12 |
 | 2.2.1 | [DQN](chapter2_rl/exercises/part21_dqn/2.2.1_DQN_exercises.ipynb) | ⬜ Not started | 0 | 0 | 6 |
 | 2.2.2 | [VPG](chapter2_rl/exercises/part22_vpg/2.2.2_VPG_exercises.ipynb) | ⬜ Not started | 0 | 0 | 9 |
-| 2.3 | [PPO](chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb) | 🟡 In progress | 0 | 2 | 14 |
+| 2.3 | [PPO](chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb) | 🟡 In progress | 0 | 1 | 14 |
 | 2.3.2 | [Goal Misgeneralisation](chapter2_rl/exercises/part32_goal_misgen/2.3.2_Goal_Misgeneralisation_exercises.ipynb) | ⬜ Not started | 0 | 0 | 11 |
-| 2.4.1 | [RLHF](chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb) | 🟡 In progress | 0 | 1 | 13 |
+| 2.4.1 | [RLHF](chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb) | ⬜ Not started | 0 | 0 | 13 |
 | 2.4.2 | [RLVR](chapter2_rl/exercises/part42_rlvr/2.4.2_RLVR_exercises.ipynb) | ⬜ Not started | 0 | 0 | 6 |
 | 2.4.3 | [RLAIF](chapter2_rl/exercises/part43_rlaif/2.4.3_RLAIF_exercises.ipynb) | 🚧 Coming soon (no exercises yet) | 0 | 0 | 0 |
 | 2.4.4 | [Reward Models & DPO](chapter2_rl/exercises/part44_reward_models_dpo/2.4.4_Reward_Models_%26_DPO_exercises.ipynb) | ⬜ Not started | 0 | 0 | 6 |
 | 2.5 | [MCTS & AlphaZero](chapter2_rl/exercises/part5_mcts_alphazero/2.5_MCTS_%26_AlphaZero_exercises.ipynb) | ⬜ Not started | 0 | 0 | 14 |
-| 3.1 | [Intro to Evals](chapter3_llm_evals/exercises/part1_intro_to_evals/3.1_Intro_to_Evals_exercises.ipynb) | 🟡 In progress | 1 | 1 | 5 |
+| 3.1 | [Intro to Evals](chapter3_llm_evals/exercises/part1_intro_to_evals/3.1_Intro_to_Evals_exercises.ipynb) | 🟡 In progress | 1 | 0 | 5 |
 | 3.2 | [Dataset Generation](chapter3_llm_evals/exercises/part2_dataset_generation/3.2_Dataset_Generation_exercises.ipynb) | ⬜ Not started | 0 | 0 | 9 |
 | 3.3 | [Running Evals with Inspect](chapter3_llm_evals/exercises/part3_running_evals_with_inspect/3.3_Running_Evals_with_Inspect_exercises.ipynb) | ⬜ Not started | 0 | 0 | 20 |
 | 3.4 | [LLM Agents](chapter3_llm_evals/exercises/part4_llm_agents/3.4_LLM_Agents_exercises.ipynb) | ⬜ Not started | 0 | 0 | 13 |
@@ -138,8 +138,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 **2️⃣ Training Neural Networks**
 
-- [ ] 🟡 add a validation loop  
-  ↳ Upstream changed `train` to return `(LivePlot, model)` instead of `(loss_list, accuracy_list, model)`. The old code was carried over, but its return value needs updating to match the new cells.
+- [ ] add a validation loop
 
 **3️⃣ Convolutions**
 
@@ -157,8 +156,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 **☆ Bonus - Feature Extraction**
 
 - [x] prepare ResNet for feature extraction *(bonus)*
-- [ ] 🟡 write training loop for feature extraction *(bonus)*  
-  ↳ Same `LivePlot` return-type change as above, and CIFAR loading now uses `CIFAR10(train=...)`. The old `get_cifar_subset`/`train` were carried over and need updating.
+- [ ] write training loop for feature extraction *(bonus)*
 
 **☆ Bonus - Convolutions From Scratch**
 
@@ -840,8 +838,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 **1️⃣ Setting up our agent**
 
-- [ ] 🟡 implement `ClassicActorCritic`  
-  ↳ Upstream replaced `get_actor_and_critic_classic` with a `ClassicActorCritic` class (`trunk` / `actor_head` / `critic_head`). My old function is kept in a "My previous answer" block right below the exercise cell, ready to port over.
+- [ ] implement `ClassicActorCritic`
 - [ ] 🟡 implement `compute_advantages`  
   ↳ Last run failed `tests.test_compute_advantages` with an `AssertionError` (hint: `next_value`/`next_terminated` are not used yet).
 - [ ] implement `get_minibatch_indices`
@@ -905,15 +902,14 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 </details>
 
-<details open>
-<summary><b>[2.4.1] RLHF</b> — 🟡 In progress (0/13)</summary>
+<details>
+<summary><b>[2.4.1] RLHF</b> — ⬜ Not started (0/13)</summary>
 
 [Open notebook](chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb)
 
 **1️⃣ RLHF via GRPO**
 
-- [ ] 🟡 implement `reward_fn_char_count`  
-  ↳ RLHF was rewritten around GRPO + Hugging Face models. The old function was carried over; the new test may need the tensor on `device`, and the argument is now called `samples`.
+- [ ] implement `reward_fn_char_count`
 - [ ] implement `compute_grpo_advantages`
 - [ ] implement `logits_to_logprobs`
 - [ ] implement `get_logprobs`
@@ -1044,8 +1040,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 **2️⃣ Case Study: Alignment Faking**
 
-- [ ] 🟡 replicate alignment faking  
-  ↳ Draft carried over as-is: it has a syntax error (`get_user_prompt(sample, ,is_free_tier_user=True)`) and upstream now uses OpenRouter with `MODEL = "meta-llama/llama-3.3-70b-instruct"`.
+- [ ] replicate alignment faking
 - [ ] further alignment faking investigations *(bonus)*
 
 **3️⃣ Threat-Modeling & Specification Design**
@@ -1361,8 +1356,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 ## Porting notes
 
 - Answers were matched against the exact upstream version each notebook was started from, so only cells I actually edited were carried over. Where upstream only tweaked docstrings/tests, just my edited functions/classes were spliced into the new cell, keeping the new tests. Merged cells have no saved outputs, so re-run them. Ported cells are tagged with `arena_port` in their cell metadata.
-- `2.4 RLHF` was renamed to `2.4.1 RLHF` and rewritten around GRPO + Hugging Face models. Two answers have no counterpart in the new version (`HookedTransformerWithValueHead`, `normalize_reward`). The old notebook, with all its answers, is kept at [`archive/chapter2_rl/2.4_RLHF_exercises_(pre-GRPO_version).ipynb`](archive/chapter2_rl/2.4_RLHF_exercises_%28pre-GRPO_version%29.ipynb).
-- `2.3 PPO`: the actor/critic exercise is now a `ClassicActorCritic` class; my old `get_actor_and_critic_classic` is kept as a "My previous answer" markdown block below it.
+- Answers to exercises that upstream has since changed were dropped rather than carried over, so those exercises show as not started: 0.2 validation loop and feature-extraction training loop, 2.3 `ClassicActorCritic` (was `get_actor_and_critic_classic`), 2.4.1 `reward_fn_char_count` (RLHF was rewritten around GRPO, and `HookedTransformerWithValueHead` / `normalize_reward` no longer exist), and the 3.1 alignment-faking draft. They are still in git history.
 - Setup tweaks carried over as extra cells (check whether they're still needed, since upstream setup changed):
   - `2.3 PPO`: `!pip install jaxtyping` and the "TARA PROGRAM" compatibility cell (pins old `gymnasium`/`ale-py`; the new notebook may not need it).
   - `2.4.1 RLHF`: `!pip install torchinfo`.
