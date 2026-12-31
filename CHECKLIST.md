@@ -4,13 +4,13 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 **Legend:** `[x]` done · `[ ] 🟡` attempted / needs attention · `[ ]` not started. Bonus exercises are listed but not counted in the totals.
 
-**Overall:** 41 / 522 core exercises done, 2 need attention.
+**Overall:** 41 / 522 core exercises done, 0 need attention.
 
 ## Summary
 
 | # | Notebook | Status | Done | Needs attention | Core exercises |
 |---|---|---|---|---|---|
-| 0.0 | [Prerequisites](chapter0_fundamentals/exercises/part0_prereqs/0.0_Prerequisites_exercises.ipynb) | 🟡 In progress | 24 | 1 | 32 |
+| 0.0 | [Prerequisites](chapter0_fundamentals/exercises/part0_prereqs/0.0_Prerequisites_exercises.ipynb) | 🟡 In progress | 24 | 0 | 32 |
 | 0.1 | [Ray Tracing](chapter0_fundamentals/exercises/part1_ray_tracing/0.1_Ray_Tracing_exercises.ipynb) | ⬜ Not started | 0 | 0 | 9 |
 | 0.2 | [CNNs & ResNets](chapter0_fundamentals/exercises/part2_cnns/0.2_CNNs_%26_ResNets_exercises.ipynb) | 🟡 In progress | 10 | 0 | 11 |
 | 0.3 | [Optimization](chapter0_fundamentals/exercises/part3_optimization/0.3_Optimization_exercises.ipynb) | 🟡 In progress | 4 | 0 | 9 |
@@ -32,7 +32,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 | 2.1 | [Intro to RL](chapter2_rl/exercises/part1_intro_to_rl/2.1_Intro_to_RL_exercises.ipynb) | 🟡 In progress | 2 | 0 | 12 |
 | 2.2.1 | [DQN](chapter2_rl/exercises/part21_dqn/2.2.1_DQN_exercises.ipynb) | ⬜ Not started | 0 | 0 | 6 |
 | 2.2.2 | [VPG](chapter2_rl/exercises/part22_vpg/2.2.2_VPG_exercises.ipynb) | ⬜ Not started | 0 | 0 | 9 |
-| 2.3 | [PPO](chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb) | 🟡 In progress | 0 | 1 | 14 |
+| 2.3 | [PPO](chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb) | ⬜ Not started | 0 | 0 | 14 |
 | 2.3.2 | [Goal Misgeneralisation](chapter2_rl/exercises/part32_goal_misgen/2.3.2_Goal_Misgeneralisation_exercises.ipynb) | ⬜ Not started | 0 | 0 | 11 |
 | 2.4.1 | [RLHF](chapter2_rl/exercises/part4_rlhf/2.4.1_RLHF_exercises.ipynb) | ⬜ Not started | 0 | 0 | 13 |
 | 2.4.2 | [RLVR](chapter2_rl/exercises/part42_rlvr/2.4.2_RLVR_exercises.ipynb) | ⬜ Not started | 0 | 0 | 6 |
@@ -83,8 +83,7 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 - [x] einops operations & broadcasting: (H1) batched logsumexp
 - [x] einops operations & broadcasting: (H2) batched softmax
 - [x] einops operations & broadcasting: (H3) batched logsoftmax
-- [ ] 🟡 einops operations & broadcasting: (H4) batched cross entropy loss  
-  ↳ Last run failed with an `AssertionError`. Revisit it (e.g. the `-inf` logit / `inf` loss edge case).
+- [ ] einops operations & broadcasting: (H4) batched cross entropy loss
 - [ ] einops operations & broadcasting: (I1) collect rows
 - [ ] einops operations & broadcasting: (I2) collect columns
 - [ ] einsum: Trace
@@ -831,16 +830,15 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 
 </details>
 
-<details open>
-<summary><b>[2.3] PPO</b> — 🟡 In progress (0/14)</summary>
+<details>
+<summary><b>[2.3] PPO</b> — ⬜ Not started (0/14)</summary>
 
 [Open notebook](chapter2_rl/exercises/part3_ppo/2.3_PPO_exercises.ipynb)
 
 **1️⃣ Setting up our agent**
 
 - [ ] implement `ClassicActorCritic`
-- [ ] 🟡 implement `compute_advantages`  
-  ↳ Last run failed `tests.test_compute_advantages` with an `AssertionError` (hint: `next_value`/`next_terminated` are not used yet).
+- [ ] implement `compute_advantages`
 - [ ] implement `get_minibatch_indices`
 - [ ] implement `PPOAgent`
 
@@ -1356,11 +1354,8 @@ Notebooks are synced to the latest upstream [ARENA](https://github.com/callummcd
 ## Porting notes
 
 - Answers were matched against the exact upstream version each notebook was started from, so only cells I actually edited were carried over. Where upstream only tweaked docstrings/tests, just my edited functions/classes were spliced into the new cell, keeping the new tests. Merged cells have no saved outputs, so re-run them. Ported cells are tagged with `arena_port` in their cell metadata.
-- Answers to exercises that upstream has since changed were dropped rather than carried over, so those exercises show as not started: 0.2 validation loop and feature-extraction training loop, 2.3 `ClassicActorCritic` (was `get_actor_and_critic_classic`), 2.4.1 `reward_fn_char_count` (RLHF was rewritten around GRPO, and `HookedTransformerWithValueHead` / `normalize_reward` no longer exist), and the 3.1 alignment-faking draft. They are still in git history.
-- Setup tweaks carried over as extra cells (check whether they're still needed, since upstream setup changed):
-  - `2.3 PPO`: `!pip install jaxtyping` and the "TARA PROGRAM" compatibility cell (pins old `gymnasium`/`ale-py`; the new notebook may not need it).
-  - `2.4.1 RLHF`: `!pip install torchinfo`.
-  - `3.1 Intro to Evals`: my Colab `userdata` OpenRouter key cell and my modified `generate_response_basic` were kept *above* the upstream versions. Upstream now uses OpenRouter natively, so these are probably no longer needed.
+- Answers to exercises that upstream has since changed were dropped rather than carried over, so those exercises show as not started: 0.2 validation loop and feature-extraction training loop, 2.3 `ClassicActorCritic` (was `get_actor_and_critic_classic`), 2.4.1 `reward_fn_char_count` (RLHF was rewritten around GRPO, and `HookedTransformerWithValueHead` / `normalize_reward` no longer exist), and the 3.1 alignment-faking draft. The two answers whose tests were failing (0.0 `batched_cross_entropy_loss`, 2.3 `compute_advantages`) were dropped too. All of it is still in git history.
+- My Colab setup tweaks (pip installs, the PPO "TARA PROGRAM" compatibility cell, the 3.1 OpenRouter key cell and modified `generate_response_basic`) were removed; the upstream setup cells are used as-is.
 - `2.1 Intro to RL`: my written answer to *"reason about toy environment"* (the **MY SOLUTION** markdown cell) was kept after that exercise.
 - All previous versions are still available in git history.
 
